@@ -504,7 +504,7 @@ export default function VirtualPortfolioScreen() {
                 {hasHoldings && (
                     <Animated.View entering={FadeInDown.delay(250).duration(400)}>
                         <TouchableOpacity style={s.addMore} onPress={handleAdd} activeOpacity={0.8}>
-                            <MaterialCommunityIcons name="plus-circle-outline" size={20} color={C.primary} />
+                            <MaterialCommunityIcons name="plus-circle-outline" size={20} color="#FFFFFF" />
                             <Text style={s.addMoreText}>Add more funds</Text>
                         </TouchableOpacity>
                     </Animated.View>
@@ -718,11 +718,10 @@ const s = StyleSheet.create({
     // Add more button
     addMore: {
         flexDirection: 'row', justifyContent: 'center', alignItems: 'center',
-        backgroundColor: C.card, borderRadius: 14, borderWidth: 1.5,
-        borderColor: C.primary, borderStyle: 'dashed',
+        backgroundColor: '#0A7D56', borderRadius: 14,
         paddingVertical: 13, marginBottom: 16, gap: 8,
     },
-    addMoreText: { fontSize: 14, fontWeight: '600', color: C.primary },
+    addMoreText: { fontSize: 15, fontWeight: '700', color: '#FFFFFF' },
 
     // Disclaimer
     disclaimer: { flexDirection: 'row', gap: 6, paddingHorizontal: 4, alignItems: 'flex-start' },
