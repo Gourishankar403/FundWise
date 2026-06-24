@@ -1,0 +1,10 @@
+export { default as MCQQuestion } from './MCQQuestion';
+export { default as TrueFalseQuestion } from './TrueFalseQuestion';
+export { default as MatchingQuestion } from './MatchingQuestion';
+export { default as FillBlankQuestion } from './FillBlankQuestion';
+export { default as OrderingQuestion } from './OrderingQuestion';
+export { default as SwipeQuestion } from './SwipeQuestion';
+export { default as ThisOrThatQuestion } from './ThisOrThatQuestion';
+export { default as SelectWrongQuestion } from './SelectWrongQuestion';
+export { default as StoryQuestion } from './StoryQuestion';
+export { default as TimeAttackQuestion } from './TimeAttackQuestion';

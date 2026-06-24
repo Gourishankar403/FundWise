@@ -1,0 +1,61 @@
+﻿src/components/questions/TrueFalseQuestion.tsx(95,33): error TS2339: Property 'correctIndicator' does not exist on type '{ container: { flex: number; paddingTop: number; }; questionCard: { backgroundColor: string; borderRadius: number; padding: number; marginBottom: number; shadowColor: string; shadowOffset: { width: number; height: number; }; shadowOpacity: number; shadowRadius: number; elevation: number; }; ... 25 more ...; guideDiv...'.
+src/components/questions/TrueFalseQuestion.tsx(96,35): error TS2339: Property 'correctIndicatorText' does not exist on type '{ container: { flex: number; paddingTop: number; }; questionCard: { backgroundColor: string; borderRadius: number; padding: number; marginBottom: number; shadowColor: string; shadowOffset: { width: number; height: number; }; shadowOpacity: number; shadowRadius: number; elevation: number; }; ... 25 more ...; guideDiv...'.
+src/components/questions/TrueFalseQuestion.tsx(114,33): error TS2339: Property 'correctIndicator' does not exist on type '{ container: { flex: number; paddingTop: number; }; questionCard: { backgroundColor: string; borderRadius: number; padding: number; marginBottom: number; shadowColor: string; shadowOffset: { width: number; height: number; }; shadowOpacity: number; shadowRadius: number; elevation: number; }; ... 25 more ...; guideDiv...'.
+src/components/questions/TrueFalseQuestion.tsx(115,35): error TS2339: Property 'correctIndicatorText' does not exist on type '{ container: { flex: number; paddingTop: number; }; questionCard: { backgroundColor: string; borderRadius: number; padding: number; marginBottom: number; shadowColor: string; shadowOffset: { width: number; height: number; }; shadowOpacity: number; shadowRadius: number; elevation: number; }; ... 25 more ...; guideDiv...'.
+src/data/newsData.ts(5,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/data/newsData.ts(35,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/data/newsData.ts(65,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/data/newsData.ts(95,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/data/newsData.ts(125,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/data/newsData.ts(155,3): error TS2740: Type '{ id: string; title: string; source: string; category: string; timestamp: string; date: string; emoji: string; whatHappened: string[]; whyImportant: string; marketImpact: { equity: { title: string; content: string; }; debt: { ...; }; sentiment: { ...; }; }; originalUrl: string; }' is missing the following properties from type 'NewsItem': summary, content, author, image_url, and 7 more.
+src/screens/EMICalculatorScreen.tsx(96,51): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ViewProps): View', gave the following error.
+    Type '{ width: `${string}%`; backgroundColor: string; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'width' are incompatible.
+        Type '`${string}%`' is not assignable to type 'DimensionValue | undefined'.
+  Overload 2 of 2, '(props: ViewProps, context: any): View', gave the following error.
+    Type '{ width: `${string}%`; backgroundColor: string; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'width' are incompatible.
+        Type '`${string}%`' is not assignable to type 'DimensionValue | undefined'.
+src/screens/LearningMapScreen.tsx(47,68): error TS2345: Argument of type 'string' is not assignable to parameter of type '{ key: string; params?: undefined; merge?: boolean | undefined; } | { name: "Welcome"; key?: string | undefined; params: undefined; merge?: boolean | undefined; } | { key: string; params?: undefined; merge?: boolean | undefined; } | ... 74 more ... | { ...; }'.
+src/screens/NewsListScreen.tsx(73,22): error TS2345: Argument of type 'any[] | undefined' is not assignable to parameter of type 'SetStateAction<any[]>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<any[]>'.
+src/screens/NewsListScreen.tsx(199,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: TextTickerProps): TextTicker', gave the following error.
+    Type '{ children: string; style: { fontSize: number; color: string; fontWeight: "600"; }; duration: number; loop: true; bounce: false; repeatSpacer: number; marqueeDelay: number; shouldAnimate: boolean; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<TextTicker> & Readonly<TextTickerProps>'.
+      Property 'shouldAnimate' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<TextTicker> & Readonly<TextTickerProps>'.
+  Overload 2 of 2, '(props: TextTickerProps, context: any): TextTicker', gave the following error.
+    Type '{ children: string; style: { fontSize: number; color: string; fontWeight: "600"; }; duration: number; loop: true; bounce: false; repeatSpacer: number; marqueeDelay: number; shouldAnimate: boolean; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<TextTicker> & Readonly<TextTickerProps>'.
+      Property 'shouldAnimate' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<TextTicker> & Readonly<TextTickerProps>'.
+src/screens/NewsListScreen.tsx(222,66): error TS2345: Argument of type '{ fundId: string; }' is not assignable to parameter of type '{ fundId: string; fundName: string; schemeCode: string; }'.
+  Type '{ fundId: string; }' is missing the following properties from type '{ fundId: string; fundName: string; schemeCode: string; }': fundName, schemeCode
+supabase/functions/bulk-update-nav-runner/index.ts(26,1): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav-runner/index.ts(26,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+supabase/functions/bulk-update-nav-runner/index.ts(33,29): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav-runner/index.ts(34,28): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav/index.ts(6,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/bulk-update-nav/index.ts(56,1): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav/index.ts(56,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+supabase/functions/bulk-update-nav/index.ts(62,29): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav/index.ts(63,36): error TS2304: Cannot find name 'Deno'.
+supabase/functions/bulk-update-nav/index.ts(117,34): error TS7006: Parameter 'fund' implicitly has an 'any' type.
+supabase/functions/bulk-update-nav/index.ts(133,29): error TS7006: Parameter 'r' implicitly has an 'any' type.
+supabase/functions/bulk-update-nav/index.ts(226,53): error TS18046: 'error' is of type 'unknown'.
+supabase/functions/finny-rag/index.ts(1,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/finny-rag/index.ts(90,27): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+supabase/functions/finny-rag/index.ts(222,1): error TS2304: Cannot find name 'Deno'.
+supabase/functions/finny-rag/index.ts(222,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+supabase/functions/finny-rag/index.ts(228,25): error TS2304: Cannot find name 'Deno'.
+supabase/functions/finny-rag/index.ts(229,36): error TS2304: Cannot find name 'Deno'.
+supabase/functions/finny-rag/index.ts(230,26): error TS2304: Cannot find name 'Deno'.
+supabase/functions/sync-all-funds/index.ts(6,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/sync-all-funds/index.ts(29,1): error TS2304: Cannot find name 'Deno'.
+supabase/functions/sync-all-funds/index.ts(29,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+supabase/functions/sync-all-funds/index.ts(36,29): error TS2304: Cannot find name 'Deno'.
+supabase/functions/sync-all-funds/index.ts(37,36): error TS2304: Cannot find name 'Deno'.
+supabase/functions/update-nav/index.ts(5,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/update-nav/index.ts(157,1): error TS2304: Cannot find name 'Deno'.
+supabase/functions/update-nav/index.ts(157,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+supabase/functions/update-nav/index.ts(165,29): error TS2304: Cannot find name 'Deno'.
+supabase/functions/update-nav/index.ts(166,36): error TS2304: Cannot find name 'Deno'.

@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "FundLingo",
+    "slug": "fundlingo",
+    "scheme": "fundlingo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "jsEngine": "hermes",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#A8E6CF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fundlingo.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#A8E6CF"
+      },
+      "package": "com.fundlingo.app"
+    },
+    "updates": {
+      "enabled": true,
+      "fallbackToCacheTimeout": 30000,
+      "checkAutomatically": "ON_LOAD"
+    },
+    "plugins": []
+  }
+}

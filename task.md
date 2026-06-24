@@ -1,0 +1,5 @@
+- `[x]` Update environment variables (local and Supabase)
+- `[x]` Update `finny-rag/index.ts` to use Gemini API
+- `[x]` Update `finny-rag/index.ts` to skip embeddings for News
+- `[x]` Deploy edge function
+- `[x]` Verify changes
